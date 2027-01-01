@@ -8,7 +8,7 @@ This page has the count and the side-by-side table. **[All 105 projects are on t
 
 Three things in houdini-bridge-mcp that none of the other 105 projects has:
 
-1. **All three safety walls at once.** No tool that runs whatever code the AI writes, every file kept inside one working folder, and a session token on every request. 58 of the 68 Houdini projects let the AI run any code, and 8 of the 68 have a written security policy.
+1. **All three safety walls at once.** No tool that runs whatever code the AI writes, every file kept inside one working folder, and a session token on every request. 58 of the 68 Houdini projects let the AI run any code, and 9 of the 68 have a written security policy.
 2. **Real places, built in.** It downloads real elevation for the coordinates you give it, and opens LAS, LAZ and E57 laser scans. Up to 1 m lidar in the United States, 0.5 m in the Netherlands and parts of France, 1 m in England, 5 m in Spain and parts of Australia, and 30 m worldwide.
 3. **The most ready-made tools.** 1,467 typed tools, each with its own checked settings. The next longest list for Houdini has 324, and the longest for Blender has 765.
 
@@ -24,10 +24,10 @@ How many of the 68 other Houdini projects have each thing. "Partly" often means 
 | Code is off or needs a person's approval | [yes](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/README.md#L272) | 7 | 7 | 54 |
 | Waits for a person before changes | [yes, for final renders](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/README.md#L90) and [wrangles](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/README.md#L272) | 1 | 15 | 52 |
 | Files kept in one folder | [yes](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/SECURITY.md#L52) | 2 | 9 | 57 |
-| Needs a password or token | [yes](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/SECURITY.md#L56) | 12 | 4 | 51 |
+| Needs a password or token | [yes](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/SECURITY.md#L56) | 13 | 4 | 50 |
 | Undo or backup | yes, in Houdini's own undo list | 38 | 7 | 23 |
 | Log a person can read | [yes](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/README.md#L187) | 13 | 15 | 39 |
-| Has a written security policy | [yes](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/SECURITY.md#L1) | 8 | 0 | 60 |
+| Has a written security policy | [yes](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/SECURITY.md#L1) | 9 | 0 | 59 |
 | **Building** |  |  |  |  |
 | Any node, any setting | left out on purpose | 45 | 9 | 14 |
 | Modeling | [yes](https://github.com/eviscerations/houdini-bridge-mcp/blob/481be86d463b0570d2c1d4c739576f5338528675/reference/catalog.json#L7026) | 5 | 46 | 17 |
@@ -109,7 +109,7 @@ How many of the 68 other Houdini projects have each thing. "Partly" often means 
 ## How this was done
 
 - **Who made it:** [Shashin Studio LLC](https://shashin.studio), the maker of houdini-bridge-mcp. The code was read with Claude, Anthropic's AI model.
-- **When:** December 29, 2026. The links go to the code as it was on that day. These projects change quickly, so check the current version before you decide.
+- **When:** December 29, 2026. The links go to the code as it was on that day. One project, KlawsFX/houdini-copilot, replaced its code on December 31, so it was read again then and the totals follow the new version. These projects change quickly, so check the current version before you decide.
 - **What "yes" means:** the tool is there in the code. We didn't run the other projects, so it says nothing about how well it works. A "no" under undo can be unfair, because Houdini may still record the steps itself.
 - **What is missing:** products whose code isn't public, because there is nothing to check.
 
